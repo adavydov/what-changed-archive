@@ -1361,9 +1361,10 @@
     "snapshots/2026-08-31/index.html": "c65547cdfee463d9e2d321074103c4b05838b46468762ff624f7b526421351b1",
     "snapshots/2026-08-31/snapshot.json": "987db0408a60cf1ef80fd3ede21839b250c0755af5c93c6ad5692fa7d26a6ada",
     "snapshots/index.html": "0575d401b1f01db571bba314a6027eaabe796b7eb6a06cdad7197b4fbddf94b4",
-    "index.html": "3edf657c7dfda4ab27d2704c6a23cf6e05a2a6446e46b2902e2d867659853172",
+    "index.html": "398f0f737bdc9f3d587ab2dc94b94fb963edcb370b5bc627cd5ece95b38d89f5",
     "assets/redirects.js": "80e613f6de0278268463673eb0f28f7b552162bf7d1f839e95546dd80fb33f9b",
-    "search.json": "70d6d1f45a82d1a989cc52fc60df47727fe7c534b0f8ae343e60b53cf2896879"
+    "search.json": "70d6d1f45a82d1a989cc52fc60df47727fe7c534b0f8ae343e60b53cf2896879",
+    "feed.json": "9f5768f9fb40294ff4ca73287335024ddb275f59863fb3199842ec347bc335e2"
   },
   "records": 1031,
   "weeks": 27,
