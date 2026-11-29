@@ -1350,20 +1350,26 @@
     "weeks/2026-06-14/index.html": "aa50443ae47f74f688f7e05c4a69fda658a17cb412beaa636efc5243bc8e4c5e",
     "weeks/2026-06-07/index.html": "96ee1045c6860a60f28fbdfd9618bb82a93b34093d9f491cf6d751f1b0674ab2",
     "weeks/2026-04-12/index.html": "dd580400cbfc257a223ab257abe860054b11d3039063601bbb2e55b8dcc25222",
-    "months/2026-06/index.html": "b378e4cdea368b7826e3435d1ef2e171747cb95c4de116cd703d4dfcb2156fdd",
-    "months/2026-07/index.html": "f8179f94b7fbdd8e7a6387399d7ab09335cedd1c691e4a863aa9a5b114644031",
-    "months/2026-08/index.html": "1c7e042c5ba4aed23d27893ce64aa74a6dcb5cab1f76e5a6cf2f6958126a73d5",
-    "months/2026-09/index.html": "8042f5fb91ad43843d9fae3e05a42d7f6dd2a32e19474e4dc4081fe89ec64703",
-    "months/2026-10/index.html": "4311f0f8559553a512ed0b2b77babc4157e5414e791e4bf57c5e468e137e4f58",
-    "months/index.html": "5c9d47a6cf99a9728fad4758523177efbf02c15a87df72f7bc88dd29dccc0cf8",
-    "snapshots/2026-10-04/index.html": "86425601be4bfeedba0fb1eddcb6a28842208a73600077fd529826e481aa62ba",
+    "months/2026-06/index.html": "7ab2629726672df853d50c1e5bce0b35ed0527d576fbb57161425db5b8beead4",
+    "months/2026-07/index.html": "6e09a3d4dae92d776dac45c54e715a72ee2b977ce321abbab71296c46eb521eb",
+    "months/2026-08/index.html": "8a178652a0206f3cb29f617d096daf8a2921b5220db00396840ba59a66ebd9b5",
+    "months/2026-09/index.html": "5ee35181ff776e8ae3b93f962f954f441a513e43465fc09cca977fd5f2bf61e4",
+    "months/2026-10/index.html": "6ba3bd8574d4951822e3e6091815a5b6a67c73d76112afb2eaf358e4a8774699",
+    "months/2026-11/index.html": "ca5e4400f80c89e1f46732cda9303dda1f2486cc2bf0b4c14a275ceabac2a3a1",
+    "months/index.html": "32627478f4985bbdefbdc2b8e61171017354671373b09edea088e2d4776317ed",
+    "editions/snapshot-2026-10-04/index.html": "86425601be4bfeedba0fb1eddcb6a28842208a73600077fd529826e481aa62ba",
+    "editions/snapshot-2026-10-04/snapshot.json": "60150c495829cec26644fc81c6668d4fc39dad1daf00196b067322de0cc650e8",
     "snapshots/2026-10-04/snapshot.json": "60150c495829cec26644fc81c6668d4fc39dad1daf00196b067322de0cc650e8",
-    "snapshots/2026-08-31/index.html": "c65547cdfee463d9e2d321074103c4b05838b46468762ff624f7b526421351b1",
-    "snapshots/2026-08-31/snapshot.json": "987db0408a60cf1ef80fd3ede21839b250c0755af5c93c6ad5692fa7d26a6ada",
-    "snapshots/index.html": "0575d401b1f01db571bba314a6027eaabe796b7eb6a06cdad7197b4fbddf94b4",
-    "index.html": "b415511b78a8b19301619b3a455ade6852faa2b086851bdf73e0d9f565d2c277",
+    "snapshots/2026-08-31/index.html": "0a9a870169b4655b1054eeb20a7e4024f855b153d870b64754bbf65c8433a3b7",
+    "snapshots/2026-08-31/snapshot.json": "1f4e770dab9f78450ee5a736741524d38dc4efd75c9bd7c8b756dd63c16b25cd",
+    "snapshots/2026-11-29/index.html": "225198d60af20c3cdc254f313812c3b2b5a56016698712a3e19689c48aaafaaa",
+    "snapshots/2026-11-29/snapshot.json": "4b8b60c4e95d469ae5eceefedcdf3a20e00fe83b8f3acce09a109ef949110df1",
+    "snapshots/2026-10-04/index.html": "48941b23966b5fe72bada8664b066a948064d5d6d9513bd6226c8c2e4f62efb5",
+    "editions/index.html": "626e8a0c6400153addc0db4c7d388b486566340d29cbee32c26aa7a48641f8ff",
+    "snapshots/index.html": "202700a61e85275341919d811d944c6c10d71e8391a5680817e25997f92ded2f",
+    "index.html": "6707a0d6fd57a96637a2a16f4ae0d04d59aa08eb1fe751bdc9734c13add34f93",
     "assets/redirects.js": "80e613f6de0278268463673eb0f28f7b552162bf7d1f839e95546dd80fb33f9b",
-    "search.json": "68499dc30018de18ab231e136961b23b6c0c3fb09b5cd39465d2a023c5d2c22c",
+    "search.json": "7ddc154fa621d7d9e8519dd686a07f2a40a9a6b92332a53f40c7da0a797ab3b4",
     "feed.json": "49e7eba52b641748d575d690aea112a6c5a32e0893bc8a9b4171b97d6ad86599"
   },
   "records": 1031,
@@ -2475,6 +2481,7 @@
     "2026-06-07": "89bc4dcbeb35b6810916f63008f1adc3d6d36f2914efb229f493a7efc7148429"
   },
   "snapshot_editions": {
-    "2026-08-31": "987db0408a60cf1ef80fd3ede21839b250c0755af5c93c6ad5692fa7d26a6ada"
+    "2026-08-31": "1f4e770dab9f78450ee5a736741524d38dc4efd75c9bd7c8b756dd63c16b25cd",
+    "2026-11-29": "4b8b60c4e95d469ae5eceefedcdf3a20e00fe83b8f3acce09a109ef949110df1"
   }
 }
