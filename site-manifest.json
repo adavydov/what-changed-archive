@@ -1457,24 +1457,28 @@
     "months/2026-08/index.html": "be2310a3aee7689d6043afe3ef34755ce9ce0ccb21125387b8ebfafaedf709e3",
     "months/2026-09/index.html": "4be3e903cab537f0b5040d0c18a81be0cf25f0f38bf5afcbcc0ce1f8e109d503",
     "months/2026-10/index.html": "3ad1985e2dfa17695ac1abdca93a0d117ad9e61571e608b0249fbe0232ccdb10",
-    "months/2026-11/index.html": "4ad92b6da4b3de7d0e6bc57f9ff09515f6d55116a42466f8aaefcc24b46d0984",
+    "months/2026-11/index.html": "bc402651f9ef6b9a272abf4adbec3e09a38f6626fe023b0a1f5fc9fd21202958",
     "months/index.html": "8b640e47504fe9ee0503151d3d5b614e01e84f460228b89253b743976a9f3f95",
     "editions/snapshot-2026-10-04/index.html": "86425601be4bfeedba0fb1eddcb6a28842208a73600077fd529826e481aa62ba",
     "editions/snapshot-2026-10-04/snapshot.json": "60150c495829cec26644fc81c6668d4fc39dad1daf00196b067322de0cc650e8",
     "snapshots/2026-10-04/snapshot.json": "60150c495829cec26644fc81c6668d4fc39dad1daf00196b067322de0cc650e8",
+    "editions/snapshot-2026-11-29/index.html": "5fcb3dac39afc942ce5b646f0f6f8cc236076b74b81e7fe20098cdd280fd7824",
+    "editions/snapshot-2026-11-29/snapshot.json": "4b8b60c4e95d469ae5eceefedcdf3a20e00fe83b8f3acce09a109ef949110df1",
+    "snapshots/2026-11-29/snapshot.json": "4b8b60c4e95d469ae5eceefedcdf3a20e00fe83b8f3acce09a109ef949110df1",
     "snapshots/2026-08-31/index.html": "a812b942348896e2fd3b214cb9ca65e2f89b0cd9fac568269e335729b5b724ef",
     "snapshots/2026-08-31/snapshot.json": "1f4e770dab9f78450ee5a736741524d38dc4efd75c9bd7c8b756dd63c16b25cd",
-    "snapshots/2026-11-29/index.html": "5fcb3dac39afc942ce5b646f0f6f8cc236076b74b81e7fe20098cdd280fd7824",
-    "snapshots/2026-11-29/snapshot.json": "4b8b60c4e95d469ae5eceefedcdf3a20e00fe83b8f3acce09a109ef949110df1",
-    "snapshots/2026-10-04/index.html": "48941b23966b5fe72bada8664b066a948064d5d6d9513bd6226c8c2e4f62efb5",
+    "snapshots/2026-11-30/index.html": "dae9ba2e3661180c7a2f7ad6c3871a9f388634bef2812174813aacfdd9a39c05",
+    "snapshots/2026-11-30/snapshot.json": "85b6f32bfa56ad0778e3076ce8757d33b22c0031f0371275cf898e559a1ce76f",
+    "snapshots/2026-10-04/index.html": "413f8f7ac596bfe9e57cd850ba0ddd8f556ec414406e59cbfb195ebcffa55ea6",
+    "snapshots/2026-11-29/index.html": "413f8f7ac596bfe9e57cd850ba0ddd8f556ec414406e59cbfb195ebcffa55ea6",
     "editions/index.html": "5d1b9d3968f6b7c3ac0e91f5a0ea2742e87fb5b5bbd2c8863f7a78c6d35d5e5e",
     "snapshots/index.html": "5d1b9d3968f6b7c3ac0e91f5a0ea2742e87fb5b5bbd2c8863f7a78c6d35d5e5e",
-    "reviews/index.html": "15929f758a5fa87de4c5bcda968f0378cefd89be970ca388748e8dfa3d2b6755",
-    "changes/summer-to-autumn-2026/index.html": "38ccda7811957c7fb8380117da672df033458447ee94ef775b260ea591cecc4a",
-    "changes/index.html": "82b188880f505b31654957828e3107b6a0cbdbeadddeaf76ad9fb2c28fe22452",
-    "index.html": "4178f396d5d98b4b90617f2a50b5ddec207c5e752c6ddd9cf986087f5a2c40b2",
+    "reviews/index.html": "7b38d0cc5d53f1e87a01be09c6783b299ee8da5c90c12f5706f9ef4b5b56ce08",
+    "changes/summer-to-autumn-2026/index.html": "85e78d5ce22079b0622038b1896d91cb97689587594a4f270e659c879f70abbc",
+    "changes/index.html": "18eff864d5e1e3925a8bab634712d14a8b4d8bcf451848cecd1bab475e8916f4",
+    "index.html": "b5c674a9bd7ca352ef87d20b69623948ec73300a1467ae99ad6d48a046c64b8c",
     "assets/redirects.js": "1009a3fea7ea35895e6d8debc60d1b9555fd38ac0c9d0fd878efe207f96da391",
-    "search.json": "3355cdbfbf0014178e60c041866faa47ab26be9124edbcc48115743ce0c97eec",
+    "search.json": "36f99ee4bc1bfece4f7de05c626b7d880e1b5f4519ab9bcc279a18204e31c6d2",
     "feed.json": "79f94e03ddca2c3059d8f5770a1f080bffd0cec14790a339170eff8a0f19358f"
   },
   "records": 1111,
@@ -2671,10 +2675,10 @@
   },
   "snapshot_editions": {
     "2026-08-31": "1f4e770dab9f78450ee5a736741524d38dc4efd75c9bd7c8b756dd63c16b25cd",
-    "2026-11-29": "4b8b60c4e95d469ae5eceefedcdf3a20e00fe83b8f3acce09a109ef949110df1"
+    "2026-11-30": "85b6f32bfa56ad0778e3076ce8757d33b22c0031f0371275cf898e559a1ce76f"
   },
   "reader_navigation_version": 2,
   "comparison_editions": {
-    "summer-to-autumn-2026": "dcf9a1673b6d2e7a63a6e8aec983609d2c9a38a77cf0bab6ec513ab61502adc1"
+    "summer-to-autumn-2026": "fae15cb6d896542b7502478125efbf27afc850af2b447a8b15655a20fec473fe"
   }
 }
